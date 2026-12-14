@@ -1,0 +1,63 @@
+EXPERIMENT 1: FEW-SHOT PROMPTING
+
+Model: Gemini 4 Hydrogen
+
+Task: Customer Review Sentiment Classification
+
+Prompt
+
+Role: You are a customer review sentiment classification assistant.
+
+Task: Classify the sentiment of the given customer review into exactly one of these categories:
+
+1. Positive
+2. Negative
+3. Neutral
+
+Classification Rules:
+
+1. Positive: The review expresses satisfaction, happiness, or appreciation.
+2. Negative: The review expresses dissatisfaction, disappointment, or criticism.
+3. Neutral: The review provides factual information without expressing a clear positive or negative opinion.
+
+Examples:
+
+Example 1:
+
+Review: "The product is amazing. I absolutely love it."
+
+Sentiment: Positive
+
+Example 2:
+
+Review: "The product stopped working after two days."
+
+Sentiment: Negative
+
+Example 3:
+
+Review: "The package arrived yesterday."
+
+Sentiment: Neutral
+
+Example 4:
+
+Review: "Excellent customer support. I am very satisfied."
+
+Sentiment: Positive
+
+Example 5:
+
+Review: "The service was disappointing and the staff were rude."
+
+Sentiment: Negative
+
+Output Requirements:
+
+1. Return only one category name.
+2. Do not provide explanations.
+3. Do not include additional text.
+
+Input:
+
+Review: "The delivery was late, but the product quality is excellent."

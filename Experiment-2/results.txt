@@ -1,0 +1,267 @@
+EXPERIMENT 2: CHAIN-OF-THOUGHT PROMPTING
+
+Model: Gemini 4 Hydrogen
+
+Task: Mathematical Problem Solving
+
+[1] Direct Prompting
+
+Prompt File: `direct-prompt.txt`
+
+Actual Output:
+1. 165
+2. 60
+3. 82.5
+4. 720
+5. 3
+6. 150
+7. 1800
+8. 96
+9. 100
+10. 10
+
+Correct Answers: 10/10
+
+Observation:
+- The model returned only the final numerical answers.
+- All 10 answers were correct.
+- It followed the requested output format.
+
+[2] Chain-of-Thought Prompting
+
+Prompt File: `cot-prompt.txt`
+
+Actual Output:
+
+Here are the step-by-step solutions to each problem:
+
+Problem 1
+
+Information Provided:
+Number of notebooks = 3
+Cost of 1 notebook = ₹45
+Number of pens = 2
+Cost of 1 pen = ₹15
+
+Operation/Formula Required:
+Multiplication and Addition
+
+Total Cost
+= (Number of notebooks × Price per notebook)
++ (Number of pens × Price per pen)
+
+Total Cost=(Number of notebooks×Price per notebook)+(Number of pens×Price per pen)
+
+Calculation Steps:
+
+Cost of 3 notebooks = 3 × 45 = ₹135
+Cost of 2 pens = 2 × 15 = ₹30
+Total cost = 135 + 30 = ₹165
+
+Final Answer:
+₹165
+
+Problem 2
+
+Information Provided:
+Distance travelled = 120 km
+Time taken = 2 hours
+
+Operation/Formula Required:
+Division
+
+Average Speed = Total Distance / Total Time
+
+Average Speed = 120 / 2 = 60 km/h
+
+Calculation Steps:
+Average Speed = 120 / 2 = 60 km/h
+
+Final Answer:
+60 km/h
+
+Problem 3
+
+Information Provided:
+Scores in four subjects = 75, 80, 85, and 90
+Total number of subjects = 4
+
+Operation/Formula Required:
+Addition and Division
+
+Average = Sum of all scores / Number of subjects
+
+Calculation Steps:
+Sum of scores = 75 + 80 + 85 + 90 = 330
+Average = 330 / 4 = 82.5
+
+Final Answer:
+82.5
+
+Problem 4
+
+Information Provided:
+Original price (Marked Price) = ₹800
+Discount percentage = 10%
+
+Operation/Formula Required:
+Percentage calculation and Subtraction
+
+Discount Amount = (Discount % / 100) × Original Price
+
+Selling Price = Original Price − Discount Amount
+
+Calculation Steps:
+Discount Amount = (10 / 100) × 800 = 0.10 × 800 = ₹80
+
+Final Selling Price = 800 − 80 = ₹720
+
+Final Answer:
+₹720
+
+Problem 5
+
+Information Provided:
+Part 1: Distance = 60 km, Speed = 30 km/h
+Part 2: Distance = 60 km, Speed = 60 km/h
+
+Operation/Formula Required:
+Division and Addition
+
+Time = Distance / Speed
+
+Total Time = Time 1 + Time 2
+
+Calculation Steps:
+Time 1 = 60 / 30 = 2 hours
+Time 2 = 60 / 60 = 1 hour
+Total Travel Time = 2 + 1 = 3 hours
+
+Final Answer:
+3 hours
+
+Problem 6
+
+Information Provided:
+Total water in the tank = 200 litres
+Percentage of water used = 25%
+
+Operation/Formula Required:
+Percentage calculation and Subtraction
+
+Water Used = (Percentage Used / 100) × Total Water
+
+Remaining Water = Total Water − Water Used
+
+Calculation Steps:
+Water Used = (25 / 100) × 200 = 0.25 × 200 = 50 litres
+
+Remaining Water = 200 − 50 = 150 litres
+
+Final Answer:
+150 litres
+
+Problem 7
+
+Information Provided:
+Number of shirts = 5
+Cost of 1 shirt = ₹400
+Total discount = ₹200
+
+Operation/Formula Required:
+Multiplication and Subtraction
+
+Final Amount Paid = (Number of shirts × Price per shirt) − Total Discount
+
+Calculation Steps:
+Total cost before discount = 5 × 400 = ₹2000
+Final amount paid = 2000 − 200 = ₹1800
+
+Final Answer:
+₹1800
+
+Problem 8
+
+Information Provided:
+Length of the rectangle = 12 cm
+Width of the rectangle = 8 cm
+
+Operation/Formula Required:
+Multiplication
+
+Area of a rectangle = Length × Width
+
+Calculation Steps:
+Area = 12 × 8 = 96 cm²
+
+Final Answer:
+96 cm²
+
+Problem 9
+
+Information Provided:
+Percentage increase = 20%
+New value after increase = 120
+
+Operation/Formula Required:
+Algebraic equation / Division
+
+Let the original number be x.
+
+x + (20% of x) = 120
+x + 0.20x = 120
+1.20x = 120
+
+Calculation Steps:
+x = 120 / 1.20
+x = 100
+
+Final Answer:
+100
+
+Problem 10
+
+Information Provided:
+Fraction of job completed = 3/5
+Time taken to complete 3/5 of the job = 6 days
+
+Operation/Formula Required:
+Division (or Unitary Method / Multiplication by reciprocal)
+
+Total Time for 1 whole job = Time Taken / Fraction of Job Completed
+
+Calculation Steps:
+Time for 1/5 of the job = 6 / 3 = 2 days
+
+Time for the entire job (5/5) = 2 × 5 = 10 days
+
+(Alternatively: 6 ÷ (3/5) = 6 × (5/3) = 30/3 = 10 days)
+
+Final Answer:
+10 days
+
+Correct Answers: 10/10
+
+Observation:
+- The model showed the information provided and the formulas used.
+- It included intermediate calculations and final answers.
+- All 10 answers were correct.
+
+[3] Comparison
+
+-----------------------------------------------------------------
+|     Metric         | Direct Prompting | CoT Prompting         |
+|--------------------|------------------|-----------------------|
+| Correct Answers    | 10/10            | 10/10                 |
+| Accuracy           | 100%             | 100%                  |
+| Intermediate Steps | No               | Yes                   |
+| Output             | Final answers    | Detailed calculations |
+-----------------------------------------------------------------
+
+[4] Conclusion
+
+Both prompting techniques achieved 100% accuracy in this experiment.
+
+Direct prompting was concise and effective for obtaining final answers. Chain-of-Thought prompting provided detailed calculations, making the solutions easier to understand and verify.
+
+Although CoT did not improve accuracy in this experiment, it improved the visibility of the problem-solving process.

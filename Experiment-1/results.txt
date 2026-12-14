@@ -1,0 +1,70 @@
+EXPERIMENT 1: ZERO-SHOT VS FEW-SHOT PROMPTING
+
+Model: Gemini 4 Hydrogen
+
+Task: Customer Review Sentiment Classification
+
+Test Input:
+
+"The delivery was late, but the product quality is excellent."
+
+[1] Zero-Shot Prompting
+
+Prompt File: `zero-shot.txt`
+
+Actual Output:
+
+Positive
+
+Observation:
+
+1. The model returned the category "Positive".
+2. It followed the required output format.
+3. It focused on the positive aspect of the review despite the negative feedback about late delivery.
+
+[2] Few-Shot Prompting
+
+Prompt File: `few-shot.txt`
+
+Examples Provided: 5
+
+Actual Output:
+
+Positive
+
+Observation:
+
+1. The model returned the category "Positive".
+2. It followed the required output format.
+3. It produced the same result as zero-shot prompting despite being provided with five examples.
+
+[3] Initial Comparison:
+
+Both prompting techniques produced the same output for the selected review. More test cases are required to determine which technique performs better.
+
+[4] Ten-Test Comparison
+
+--------------------------------
+|Test| Zero-Shot   | Few-Shot  |
+|----|-------------|-----------|
+| 1  | Positive    | Positive  |
+| 2  | Positive    | Positive  |
+| 3  | Negative    | Negative  |
+| 4  | Neutral     | Neutral   |
+| 5  | Negative    | Positive  |
+| 6  | Negative    | Negative  |
+| 7  | Neutral     | Neutral   |
+| 8  | Positive    | Positive  |
+| 9  | Negative    | Negative  |
+| 10 | Neutral     | Neutral   |
+--------------------------------
+
+[5] Analysis
+
+- Zero-shot produced 9 correct classifications out of 10 (90%).
+- Few-shot produced 10 correct classifications out of 10 (100%).
+- Few-shot prompting achieved higher accuracy in these 10 test cases by providing examples.
+- Both approaches followed the required output format.
+
+Conclusion:
+Few-shot prompting performed better than zero-shot prompting in this experiment.

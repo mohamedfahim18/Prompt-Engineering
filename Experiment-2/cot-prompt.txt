@@ -1,0 +1,36 @@
+EXPERIMENT 2B: CHAIN-OF-THOUGHT PROMPTING
+
+You are a mathematical problem-solving assistant.
+
+Solve each mathematical problem carefully.
+
+For every problem:
+1. Identify the information provided.
+2. Identify the mathematical operation or formula required.
+3. Show the essential calculation steps.
+4. Provide the final numerical answer clearly.
+
+Make sure the calculations are accurate. Do not skip important calculation steps.
+
+
+Problems:
+
+1. A shop sells 3 notebooks for ₹45 each and 2 pens for ₹15 each. What is the total cost?
+
+2. A train travels 120 km in 2 hours. What is its average speed in km/h?
+
+3. A student scores 75, 80, 85, and 90 in four subjects. What is the average score?
+
+4. A product costs ₹800. It is sold at a 10% discount. What is the final selling price?
+
+5. A car travels 60 km at 30 km/h and another 60 km at 60 km/h. What is the total travel time in hours?
+
+6. A water tank contains 200 litres. If 25% of the water is used, how many litres remain?
+
+7. A person buys 5 shirts for ₹400 each and receives a total discount of ₹200. What is the final amount paid?
+
+8. A rectangle has a length of 12 cm and a width of 8 cm. What is its area?
+
+9. A number is increased by 20% and becomes 120. What was the original number?
+
+10. A worker completes 3/5 of a job in 6 days. At the same rate, how many days will be required to complete the entire job?

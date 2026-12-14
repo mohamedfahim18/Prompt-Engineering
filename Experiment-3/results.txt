@@ -1,0 +1,142 @@
+EXPERIMENT 3: STRUCTURED OUTPUT (JSON)
+
+Model: Gemini 4 Hydrogen
+
+Task: Customer Review Sentiment Classification
+
+[1] Prompt Details
+
+Prompt File: `json-prompt.txt`
+
+Required JSON Fields:
+- review (String)
+- sentiment (String)
+- confidence (Number)
+- reason (String)
+
+[2] Actual Model Outputs
+
+Test 1:
+{
+  "review": "The product is amazing. I absolutely love it.",
+  "sentiment": "Positive",
+  "confidence": 0.99,
+  "reason": "The customer expresses strong satisfaction and appreciation using positive phrases like 'amazing' and 'absolutely love it'."
+}
+
+Test 2:
+{
+  "review": "The product stopped working after two days.",
+  "sentiment": "Negative",
+  "confidence": 0.96,
+  "reason": "The customer reports that the product failed shortly after purchase, indicating dissatisfaction and a negative experience."
+}
+
+Test 3:
+{
+  "review": "The package arrived yesterday.",
+  "sentiment": "Neutral",
+  "confidence": 0.98,
+  "reason": "The statement simply reports a factual delivery event without expressing any positive or negative opinion."
+}
+
+Test 4:
+{
+  "review": "The customer support team was extremely helpful.",
+  "sentiment": "Positive",
+  "confidence": 0.98,
+  "reason": "The customer expresses appreciation and satisfaction with the customer support team by describing them as extremely helpful."
+}
+
+Test 5:
+{
+  "review": "The delivery was late and the packaging was damaged.",
+  "sentiment": "Negative",
+  "confidence": 0.98,
+  "reason": "The customer expresses dissatisfaction and criticism about both a delayed delivery and damaged packaging."
+}
+
+Test 6:
+{
+  "review": "The laptop has 16GB RAM and 512GB storage.",
+  "sentiment": "Neutral",
+  "confidence": 0.99,
+  "reason": "The review only states factual product specifications without expressing any positive or negative opinion."
+}
+
+Test 7:
+{
+  "review": "I am very disappointed with the quality of this product.",
+  "sentiment": "Negative",
+  "confidence": 0.99,
+  "reason": "The customer explicitly expresses strong disappointment and dissatisfaction with the product's quality."
+}
+
+Test 8:
+{
+  "review": "The headphones are comfortable and the sound quality is outstanding.",
+  "sentiment": "Positive",
+  "confidence": 0.99,
+  "reason": "The customer expresses clear satisfaction and praise for both the comfort and the outstanding sound quality of the headphones."
+}
+
+Test 9:
+{
+  "review": "The order contains two notebooks and one pen.",
+  "sentiment": "Neutral",
+  "confidence": 0.99,
+  "reason": "The statement simply provides factual information about the items in the order without expressing any positive or negative opinion."
+}
+
+Test 10:
+{
+  "review": "The service was excellent, but the delivery was disappointing.",
+  "sentiment": "Neutral",
+  "confidence": 0.6,
+  "reason": "The review expresses mixed sentiment by praising the service as excellent while criticizing the delivery as disappointing, resulting in no clear overall positive or negative opinion."
+}
+
+[3] Validation Results
+
+Total Test Cases: 10
+Valid JSON Outputs: 10/10
+Schema Validation Success Rate: 100%
+
+------------------------------------------------------------
+| Test | Valid JSON | Required Fields | Correct Data Types |
+|------|------------|-----------------|--------------------|
+| 1    | Yes        | Yes             | Yes                |
+| 2    | Yes        | Yes             | Yes                |
+| 3    | Yes        | Yes             | Yes                |
+| 4    | Yes        | Yes             | Yes                |
+| 5    | Yes        | Yes             | Yes                |
+| 6    | Yes        | Yes             | Yes                |
+| 7    | Yes        | Yes             | Yes                |
+| 8    | Yes        | Yes             | Yes                |
+| 9    | Yes        | Yes             | Yes                |
+| 10   | Yes        | Yes             | Yes                |
+------------------------------------------------------------
+
+[4] Evaluation
+
+Total Tests: 10
+
+Valid JSON Responses: 10/10
+
+Responses Following the Required Schema: 10/10
+
+Success Rate: 100%
+
+[5] Observations
+
+- The model generated valid JSON for all 10 test inputs.
+- All four required fields were present in every response.
+- All fields followed their specified data types.
+- The model correctly classified positive, negative, neutral, and mixed customer reviews according to the observed outputs.
+- The mixed review in Test 10 received a confidence value of 0.60, while the other responses had confidence values between 0.96 and 0.99.
+
+[6] Conclusion
+
+The experiment demonstrated that clear instructions and a predefined JSON structure can help an LLM consistently generate structured, machine-readable responses.
+
+Gemini successfully followed the required JSON format in all 10 test cases, achieving a 100% schema success rate.
